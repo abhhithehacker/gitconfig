@@ -1,0 +1,10 @@
+# CLient to run
+bash gitcon.sh
+--------------
+
+# Once the output is received
+bash gitconOutFile.sh
+--------------
+
+# Output file in githubConfigOutput.html
+
